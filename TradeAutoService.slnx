@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TradeAutoService.API/TradeAutoService.API.csproj" />
+    <Project Path="src/TradeAutoService.Application/TradeAutoService.Application.csproj" />
+    <Project Path="src/TradeAutoService.Domain/TradeAutoService.Domain.csproj" />
+    <Project Path="src/TradeAutoService.Infrastructure/TradeAutoService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Элементы решения/">
+    <File Path="check-environment.ps1" />
+    <File Path="test-domain.ps1" />
+  </Folder>
+</Solution>

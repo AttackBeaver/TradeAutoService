@@ -1,0 +1,6 @@
+@TradeAutoService.API_HostAddress = http://localhost:5007
+
+GET {{TradeAutoService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
